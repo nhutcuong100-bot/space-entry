@@ -1,0 +1,38 @@
+/* style.css — page chrome around the game canvas. One job: center the game
+   and keep the page dark so the star map reads. */
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #02050e;
+  height: 100%;
+}
+
+#stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+#game {
+  display: block;
+  width: min(1280px, 96vw);
+  height: auto;
+  background: #050914;
+  border: 1px solid #33507f;
+  border-radius: 8px;
+  box-shadow: 0 0 56px rgba(70, 120, 210, 0.28);
+}
+
+#fallback {
+  margin: 0;
+  max-width: 1280px;
+  color: #8ea3c8;
+  font: 12px Verdana, sans-serif;
+  text-align: center;
+}
